@@ -1,0 +1,79 @@
+{
+  "expo": {
+    "name": "Kanova Estimator",
+    "slug": "kanova-estimator",
+    "scheme": "kanova-estimator",
+    "version": "1.1.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.kanovaaisolutions.estimator",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Turn your voice note into text for the quote.",
+        "NSMicrophoneUsageDescription": "Record a voice note describing the job you want quoted."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.kanovaaisolutions.estimator",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Take photos of the surfaces you want quoted.",
+          "photosPermission": "Choose photos of the surfaces you want quoted.",
+          "microphonePermission": "Record a voice note describing the job you want quoted."
+        }
+      ],
+      "expo-sharing",
+      "expo-secure-store",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Record a voice note describing the job you want quoted.",
+          "speechRecognitionPermission": "Turn your voice note into text for the quote.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.tts"
+          ]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "63c82406-7957-4cc8-810e-bc3f9a43eaf9"
+      }
+    },
+    "owner": "areeba07",
+    "updates": {
+      "url": "https://u.expo.dev/63c82406-7957-4cc8-810e-bc3f9a43eaf9"
+    }
+  }
+}

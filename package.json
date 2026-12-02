@@ -1,0 +1,24 @@
+{
+  "name": "kanova-estimator",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "overrides": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "estimate": "npm run estimate -w @kanova/vision --",
+    "server": "npm run start -w @kanova/server",
+    "app": "npm run start -w @kanova/mobile --",
+    "web": "npm run web -w @kanova/mobile",
+    "functions:sync": "node scripts/sync-functions.mjs",
+    "functions:deploy": "node scripts/sync-functions.mjs && npx supabase functions deploy --use-api",
+    "db:push": "npx supabase db push --remote",
+    "app:tunnel": "npm run start -w @kanova/mobile -- --tunnel"
+  }
+}

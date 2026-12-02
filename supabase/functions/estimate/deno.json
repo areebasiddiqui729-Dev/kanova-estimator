@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "@anthropic-ai/sdk": "npm:@anthropic-ai/sdk@0.131.0",
+    "@kanova/pricing": "../_shared/kanova/pricing/index.ts"
+  }
+}
