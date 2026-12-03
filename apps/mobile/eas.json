@@ -12,13 +12,6 @@
         "buildType": "apk"
       }
     },
-    "preview-classic": {
-      "extends": "preview",
-      "channel": "classic",
-      "env": {
-        "APP_VARIANT": "classic"
-      }
-    },
     "production": {
       "environment": "production",
       "channel": "production",
